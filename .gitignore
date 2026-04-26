@@ -1,0 +1,4 @@
+*.zip
+opencode.json
+*~
+.DS_Store
